@@ -1,0 +1,68 @@
+:root {
+  --font-family: "Modak", cursive;
+  --clock-size: 10em;
+  --clock-adjust-y: -0.3em;
+  --clock-adjust-x: -0.3em;
+
+  --color-bg: #1B211A;
+  --color-hour: #dbeeba;
+  --color-min: #dbeeba;
+  --color-sep: #9dc733;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  user-select: none;
+  background-color: var(--color-bg)
+}
+
+body * {
+  min-width: 0;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+#time {
+  font-family: var(--font-family);
+  font-size: var(--clock-size);
+
+  position: relative;
+  width: 1px;
+  height: 1px;
+  top: 50%;
+  left: 70%;
+}
+
+#hour {
+  position: absolute;
+  bottom: var(--clock-adjust-y);
+  right: var(--clock-adjust-x);
+  color: var(--color-hour);
+
+}
+
+#min {
+  position: absolute;
+  top: var(--clock-adjust-y);
+  left: var(--clock-adjust-x);
+  color: var(--color-min);
+}
+
+#line {
+  position: absolute;
+  rotate: 60deg;
+  top: -.8em;
+  left: 0;
+  width: 0.15em;
+  height: 1.4em;
+  background-color: var(--color-sep);
+  border-radius: 0.06em;
+}
+
+#sec {}

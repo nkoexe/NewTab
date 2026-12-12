@@ -1,6 +1,6 @@
 // Number of colors in the background gradient 
 const bg_colors = 4;
-const bg_dark = false;
+const bg_dark = true;
 
 function refresh_clock() {
   const hour_text = document.getElementById("hour");

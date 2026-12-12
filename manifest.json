@@ -5,7 +5,7 @@
   "description": "Minimal new tab with a background gradient and a clock",
   "author": "nkoexe",
   "chrome_url_overrides": {
-    "newtab": "index.html"
+    "newtab": "v2/index.html"
   },
   "icons": {
     "16": "icon.png"
